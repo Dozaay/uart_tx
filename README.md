@@ -6,11 +6,11 @@ This project implements a pipelined UART transmitter in Verilog with FSM-based c
 ## Completed
 - FSM-driven UART TX RTL, parameterized for data width and baud rate
 
-##Planned
+## Planned
 - Functional simulation (ModelSim/GTKWave) to confirm framing behavior
 - UVM-based testbench (driver/monitor/scoreboard/sequencer) for coverage-driven verification
 
 Note: Currently deprioritized in favor of AXI-Lite formal verification work while JasperGold (university license) access is still available.
 
-##Tools
+## Tools
 Verilog (ModelSim/UVM planned)
