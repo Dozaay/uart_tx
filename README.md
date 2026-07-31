@@ -3,20 +3,14 @@
 ## Executive Summary
 This project implements a pipelined UART transmitter in Verilog with FSM-based control, verified using self-checking testbenches and Python-based protocol checking.
 
-### Features:
-- Parametric baud rate and data width
-- FSM-driven UART TX
-- Python scripts for simulation automation and protocol verification
-- Complete testbench with assertions
+## Completed
+- FSM-driven UART TX RTL, parameterized for data width and baud rate
 
-## Project Highlights
-- RTL and FSM design in Verilog
-- Full test automation pipeline
-- Post-simulation log parsing with Python
+##Planned
+- Functional simulation (ModelSim/GTKWave) to confirm framing behavior
+- UVM-based testbench (driver/monitor/scoreboard/sequencer) for coverage-driven verification
 
-## Tools Used
-- Modelsim, Verilog, GTKWave
-- Python
+Note: Currently deprioritized in favor of AXI-Lite formal verification work while JasperGold (university license) access is still available.
 
-## Results
-- ... 
+##Tools
+Verilog (ModelSim/UVM planned)
