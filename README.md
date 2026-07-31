@@ -20,6 +20,3 @@ This project implements a pipelined UART transmitter in Verilog with FSM-based c
 
 ## Results
 - ... 
-
-## Documentation
-See [`UART_TX.ipynb`](./UART_TX.ipynb) for full technical documentation.
