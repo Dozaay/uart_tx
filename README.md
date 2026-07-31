@@ -17,7 +17,6 @@ This project implements a pipelined UART transmitter in Verilog with FSM-based c
 ## Tools Used
 - Modelsim, Verilog, GTKWave
 - Python
-- Jupyter Notebook for technical documentation
 
 ## Results
 - ... 
